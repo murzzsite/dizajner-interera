@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дизайнер интерьера | Дизайн-проект квартиры и дома под ключ</title>
+  <meta name="description" content="Дизайнер интерьера — дизайн-проект квартиры и загородного дома, 3D-визуализация, авторский надзор. Индивидуальный подход, работа по договору.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <div class="logo__mark">
+        <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><rect x="3" y="3" width="8" height="8" rx="1" fill="#fff"/><rect x="13" y="3" width="8" height="8" rx="1" fill="rgba(255,255,255,.6)"/><rect x="3" y="13" width="8" height="8" rx="1" fill="rgba(255,255,255,.6)"/><rect x="13" y="13" width="8" height="8" rx="1" fill="rgba(255,255,255,.3)"/></svg>
+      </div>
+      <span class="logo__text">Елена<span class="logo__suffix"> · дизайнер интерьера</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#price">Цены</a>
+      <a href="#process">Этапы</a>
+      <a href="#works">Портфолио</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Консультация</a>
+    </nav>
+    <a href="tel:+79990000000" class="header__phone">+7 (999) 000-00-00</a>
+    <a href="#contact" class="btn btn--accent btn--sm"><span>Консультация</span></a>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">Дизайнер интерьера · Ваш город</div>
+      <h1 class="hero__title">Пространство,<br>в котором <em>хочется жить</em></h1>
+      <p class="hero__sub">Создаю дизайн-проекты квартир и домов, которые отражают характер хозяев. Функциональность, эстетика и ваш образ жизни — в каждом решении.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--accent">Получить консультацию</a>
+        <a href="#works" class="btn btn--ghost">Смотреть проекты</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat"><span class="hero__num" data-target="8">0</span><span class="hero__unit">+</span><span class="hero__label">лет опыта</span></div>
+        <div class="hero__stat"><span class="hero__num" data-target="120">0</span><span class="hero__unit">+</span><span class="hero__label">проектов</span></div>
+        <div class="hero__stat"><span class="hero__num" data-target="15000">0</span><span class="hero__unit"> м²</span><span class="hero__label">спроектировано</span></div>
+      </div>
+    </div>
+    <div class="hero__card">
+      <div class="hero__photo-wrap">
+        <div class="hero__photo-placeholder">
+          <svg viewBox="0 0 80 60" fill="none" width="64"><rect x="4" y="8" width="72" height="44" rx="4" fill="rgba(90,114,96,.12)" stroke="#5a7260" stroke-width="1.2"/><rect x="10" y="14" width="28" height="32" rx="2" fill="rgba(90,114,96,.15)" stroke="#5a7260" stroke-width="1"/><rect x="44" y="14" width="26" height="14" rx="2" fill="rgba(90,114,96,.15)" stroke="#5a7260" stroke-width="1"/><rect x="44" y="32" width="26" height="14" rx="2" fill="rgba(90,114,96,.1)" stroke="#5a7260" stroke-width="1"/></svg>
+          <span>Фото проекта</span>
+        </div>
+      </div>
+      <div class="hero__card-info">
+        <div class="hero__card-name">Елена — <em>дизайнер интерьера</em></div>
+        <div class="hero__card-subs">
+          <span class="tag">Квартиры</span>
+          <span class="tag">Дома</span>
+          <span class="tag">3D-визуализация</span>
+          <span class="tag">Надзор</span>
+        </div>
+        <div class="hero__card-feats">
+          <div class="hero__card-feat"><svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M3 8l3.5 3.5L13 4" stroke="#5a7260" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Бесплатная первичная консультация</div>
+          <div class="hero__card-feat"><svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M3 8l3.5 3.5L13 4" stroke="#5a7260" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>3D-визуализация до начала ремонта</div>
+          <div class="hero__card-feat"><svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M3 8l3.5 3.5L13 4" stroke="#5a7260" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Работаю по договору с гарантией</div>
+        </div>
+        <a href="#contact" class="btn btn--accent btn--full">Обсудить проект</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРЕИМУЩЕСТВА ===== -->
+<section class="advantages" id="about">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Почему выбирают меня</div>
+      <h2 class="section-title">Дизайн — это не только красиво,<br>но и удобно жить</h2>
+    </div>
+    <div class="advantages__grid">
+      <div class="adv">
+        <div class="adv__icon"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="rgba(90,114,96,.1)"/><rect x="8" y="8" width="10" height="10" rx="2" stroke="#5a7260" stroke-width="1.8"/><rect x="22" y="8" width="10" height="10" rx="2" stroke="#5a7260" stroke-width="1.8"/><rect x="8" y="22" width="10" height="10" rx="2" stroke="#5a7260" stroke-width="1.8"/><rect x="22" y="22" width="10" height="10" rx="2" fill="rgba(90,114,96,.2)" stroke="#5a7260" stroke-width="1.8"/></svg></div>
+        <h3 class="adv__title">Индивидуальный подход</h3>
+        <p class="adv__text">Каждый проект — с нуля. Изучаю ваш образ жизни, привычки, предпочтения. Никаких шаблонов — только решения под вас.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="rgba(90,114,96,.1)"/><path d="M10 20l4 4 12-12" stroke="#5a7260" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="8" width="24" height="24" rx="4" stroke="#5a7260" stroke-width="1.8"/></svg></div>
+        <h3 class="adv__title">Работа по договору</h3>
+        <p class="adv__text">Фиксирую объём, сроки и стоимость в договоре. Вы знаете, что получите и когда. Никаких доплат в процессе работы.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="rgba(90,114,96,.1)"/><path d="M12 28V16l8-8 8 8v12H24v-7h-8v7H12z" stroke="#5a7260" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3 class="adv__title">3D до начала ремонта</h3>
+        <p class="adv__text">Вы видите будущее пространство ещё до того, как строители приступят к работе. Меняем и согласовываем на экране, не на объекте.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="rgba(90,114,96,.1)"/><circle cx="20" cy="20" r="10" stroke="#5a7260" stroke-width="1.8"/><path d="M20 14v7l4 2" stroke="#5a7260" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="adv__title">Авторский надзор</h3>
+        <p class="adv__text">Контролирую реализацию на каждом этапе — выезды на объект, проверка исполнения. Ремонт идёт по проекту, а не «по-своему».</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="rgba(90,114,96,.1)"/><path d="M10 30l8-12 6 8 4-6 6 10H10z" stroke="#5a7260" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3 class="adv__title">Подбор материалов и мебели</h3>
+        <p class="adv__text">Знаю рынок — помогу выбрать качественные материалы в рамках вашего бюджета. Без переплат за «дизайнерские» наценки.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="rgba(90,114,96,.1)"/><path d="M20 10c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10-4.5-10-10-10z" stroke="#5a7260" stroke-width="1.8"/><path d="M15 20l3.5 3.5 7-7" stroke="#5a7260" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="adv__title">Соблюдение сроков</h3>
+        <p class="adv__text">Сдаю проект в оговорённые сроки. Чёткий план работы и регулярная коммуникация — вы всегда знаете, на каком этапе находитесь.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== УСЛУГИ ===== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Что я делаю</div>
+      <h2 class="section-title">Полный цикл — от идеи до реализации</h2>
+    </div>
+    <div class="services__grid">
+      <div class="srv">
+        <div class="srv__icon"><svg viewBox="0 0 32 32" fill="none"><rect x="3" y="3" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="18" y="3" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="18" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="18" y="18" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg></div>
+        <h3 class="srv__title">Дизайн-проект квартиры</h3>
+        <p class="srv__text">Полный комплект документации: планировки, чертежи, спецификации материалов, рабочие чертежи для строителей. Всё для уверенного ремонта.</p>
+        <div class="srv__price">от 2 500 ₽/м²</div>
+        <div class="srv__note">включая 3D-визуализацию</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L4 10v4c0 8 5 14 12 16 7-2 12-8 12-16v-4L16 4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 16l3.5 3.5 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="srv__title">Дизайн загородного дома</h3>
+        <p class="srv__text">Работаю с домами и коттеджами любой площади. Учитываю архитектуру здания, природное окружение и образ жизни вашей семьи.</p>
+        <div class="srv__price">от 2 000 ₽/м²</div>
+        <div class="srv__note">включая 3D-визуализацию</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon"><svg viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M4 16h24M16 4v24" stroke="currentColor" stroke-width="1" stroke-dasharray="3 2"/><circle cx="10" cy="10" r="3" fill="rgba(90,114,96,.3)" stroke="currentColor" stroke-width="1.2"/></svg></div>
+        <h3 class="srv__title">3D-визуализация</h3>
+        <p class="srv__text">Фотореалистичные рендеры вашего будущего интерьера. Увидите каждый угол комнаты в нужном освещении — до начала ремонта.</p>
+        <div class="srv__price">от 5 000 ₽/помещение</div>
+        <div class="srv__note">~5–7 рабочих дней</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M16 10v7l4 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 6l2 2M24 6l-2 2M8 26l2-2M24 26l-2-2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+        <h3 class="srv__title">Авторский надзор</h3>
+        <p class="srv__text">Еженедельные выезды на объект, проверка качества работ, коммуникация с подрядчиками. Ремонт реализуется точно по проекту.</p>
+        <div class="srv__price">от 15 000 ₽/месяц</div>
+        <div class="srv__note">минимум 3 визита в месяц</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon"><svg viewBox="0 0 32 32" fill="none"><path d="M6 26V12l10-8 10 8v14H20v-8h-8v8H6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 18h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <h3 class="srv__title">Подбор мебели и материалов</h3>
+        <p class="srv__text">Помогу выбрать мебель, отделочные материалы, освещение и текстиль в рамках вашего бюджета. Без лишних переплат и бесконечных поездок по магазинам.</p>
+        <div class="srv__price">от 15 000 ₽</div>
+        <div class="srv__note">за проект или отдельную комнату</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon"><svg viewBox="0 0 32 32" fill="none"><path d="M22.45 8a5.47 5.47 0 00-3.91 1.64L16 12.16l-2.54-2.52a5.5 5.5 0 00-7.77 7.77L16 27.71l10.31-10.31A5.5 5.5 0 0022.45 8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3 class="srv__title">Декорирование / стилизация</h3>
+        <p class="srv__text">Финальные штрихи: декор, текстиль, растения, освещение. Подхожу к готовым пространствам — «оживляю» интерьер без капитального ремонта.</p>
+        <div class="srv__price">от 20 000 ₽</div>
+        <div class="srv__note">за комнату или всю квартиру</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРАЙС ===== -->
+<section class="price" id="price">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Стоимость</div>
+      <h2 class="section-title">Прозрачное ценообразование</h2>
+    </div>
+    <div class="price__cols">
+      <div class="price__block">
+        <div class="price__block-title">Проектирование</div>
+        <table class="price__table">
+          <thead><tr><th>Услуга</th><th>Стоимость</th></tr></thead>
+          <tbody>
+            <tr><td>Консультация (первичная)</td><td>бесплатно</td></tr>
+            <tr><td>Концепция интерьера</td><td>от 20 000 ₽</td></tr>
+            <tr><td>Дизайн-проект квартиры</td><td>от 2 500 ₽/м²</td></tr>
+            <tr><td>Дизайн загородного дома</td><td>от 2 000 ₽/м²</td></tr>
+            <tr><td>3D-визуализация (комната)</td><td>от 5 000 ₽</td></tr>
+            <tr><td>Подбор мебели и материалов</td><td>от 15 000 ₽</td></tr>
+            <tr class="price__row--accent"><td>Декорирование / стилизация</td><td>от 20 000 ₽</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="price__block">
+        <div class="price__block-title">Авторский надзор</div>
+        <table class="price__table">
+          <thead><tr><th>Формат</th><th>Стоимость</th></tr></thead>
+          <tbody>
+            <tr><td>Выезд на объект (разовый)</td><td>3 000 ₽</td></tr>
+            <tr><td>Надзор / мес. (до 60 м²)</td><td>15 000 ₽</td></tr>
+            <tr><td>Надзор / мес. (60–120 м²)</td><td>20 000 ₽</td></tr>
+            <tr><td>Надзор / мес. (от 120 м²)</td><td>от 25 000 ₽</td></tr>
+            <tr><td>Онлайн-консультация (час)</td><td>3 000 ₽</td></tr>
+            <tr class="price__row--accent"><td>Ведение проекта «под ключ»</td><td>индивидуально</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="price__note">
+      <svg viewBox="0 0 20 20" fill="none" width="18" height="18"><circle cx="10" cy="10" r="9" stroke="#5a7260" stroke-width="1.5"/><path d="M10 9v5M10 7v1" stroke="#5a7260" stroke-width="1.5" stroke-linecap="round"/></svg>
+      Точная стоимость рассчитывается индивидуально после консультации и замера. Цена фиксируется в договоре — никаких доплат в процессе.
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРОЦЕСС ===== -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Этапы работы</div>
+      <h2 class="section-title">От первой встречи до готового интерьера</h2>
+    </div>
+    <div class="process__steps">
+      <div class="step">
+        <div class="step__num">01</div>
+        <div class="step__body">
+          <h3 class="step__title">Знакомство и консультация</h3>
+          <p class="step__text">Встречаемся лично или онлайн. Обсуждаю ваш образ жизни, пожелания к интерьеру, стиль, бюджет и сроки. Первая консультация — бесплатно.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__num">02</div>
+        <div class="step__body">
+          <h3 class="step__title">Замер и анализ пространства</h3>
+          <p class="step__text">Приезжаю на объект, делаю точные обмеры, фотографирую, анализирую планировку. Изучаю инсоляцию, несущие стены, коммуникации.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__num">03</div>
+        <div class="step__body">
+          <h3 class="step__title">Концепция и 3D-визуализация</h3>
+          <p class="step__text">Разрабатываю концепцию дизайна с настроением, материалами и мебелью. Создаю фотореалистичные 3D-рендеры каждого помещения — согласовываем образ.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__num">04</div>
+        <div class="step__body">
+          <h3 class="step__title">Рабочий проект</h3>
+          <p class="step__text">Полный комплект чертежей: планы полов, потолков, стен, электрики, сантехники. Спецификации материалов и мебели. Всё, что нужно строителям для точного исполнения.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__num">05</div>
+        <div class="step__body">
+          <h3 class="step__title">Авторский надзор</h3>
+          <p class="step__text">Контролирую ремонт — выезды на объект, проверка работ, решение технических вопросов с бригадой. Ваш интерьер реализуется именно так, как задумано.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПОРТФОЛИО ===== -->
+<section class="works" id="works">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Портфолио</div>
+      <h2 class="section-title">Реализованные проекты</h2>
+    </div>
+    <div class="works__grid">
+      <div class="work-card">
+        <div class="work-card__img work-card__img--ph">
+          <svg viewBox="0 0 80 60" fill="none" width="60"><rect x="4" y="6" width="72" height="48" rx="4" fill="rgba(90,114,96,.1)" stroke="#5a7260" stroke-width="1"/><rect x="10" y="12" width="30" height="36" rx="2" fill="rgba(90,114,96,.15)" stroke="#5a7260" stroke-width="1"/><rect x="46" y="12" width="22" height="16" rx="2" fill="rgba(90,114,96,.12)" stroke="#5a7260" stroke-width="1"/><rect x="46" y="32" width="22" height="16" rx="2" fill="rgba(90,114,96,.08)" stroke="#5a7260" stroke-width="1"/></svg>
+          <span class="work-card__tag">Квартира</span>
+        </div>
+        <div class="work-card__body">
+          <div class="work-card__title">Скандинавский минимализм · 68 м²</div>
+          <p class="work-card__text">Трёхкомнатная квартира в светлых тонах. Открытая гостиная с кухней, максимум естественного света, функциональное хранение.</p>
+          <div class="work-card__meta"><span>Стиль: Скандинавия</span><span>68 м²</span></div>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-card__img work-card__img--ph">
+          <svg viewBox="0 0 80 60" fill="none" width="60"><path d="M4 50L40 8l36 42H4z" fill="rgba(90,114,96,.1)" stroke="#5a7260" stroke-width="1" stroke-linejoin="round"/><rect x="28" y="32" width="24" height="18" rx="2" fill="rgba(90,114,96,.15)" stroke="#5a7260" stroke-width="1"/><rect x="10" y="26" width="14" height="10" rx="2" fill="rgba(90,114,96,.12)" stroke="#5a7260" stroke-width="1"/><rect x="56" y="26" width="14" height="10" rx="2" fill="rgba(90,114,96,.12)" stroke="#5a7260" stroke-width="1"/></svg>
+          <span class="work-card__tag">Дом</span>
+        </div>
+        <div class="work-card__body">
+          <div class="work-card__title">Загородный дом в современном стиле · 180 м²</div>
+          <p class="work-card__text">Двухэтажный дом для семьи с детьми. Продуманное зонирование, натуральные материалы, панорамные окна в гостиной.</p>
+          <div class="work-card__meta"><span>Стиль: Contemporary</span><span>180 м²</span></div>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-card__img work-card__img--ph">
+          <svg viewBox="0 0 80 60" fill="none" width="60"><rect x="4" y="8" width="72" height="44" rx="4" fill="rgba(90,114,96,.08)" stroke="#5a7260" stroke-width="1"/><rect x="10" y="14" width="18" height="32" rx="2" fill="rgba(90,114,96,.15)" stroke="#5a7260" stroke-width="1"/><rect x="32" y="14" width="18" height="14" rx="2" fill="rgba(90,114,96,.12)" stroke="#5a7260" stroke-width="1"/><rect x="54" y="14" width="18" height="32" rx="2" fill="rgba(90,114,96,.12)" stroke="#5a7260" stroke-width="1"/><rect x="32" y="32" width="18" height="14" rx="2" fill="rgba(90,114,96,.08)" stroke="#5a7260" stroke-width="1"/></svg>
+          <span class="work-card__tag">Студия</span>
+        </div>
+        <div class="work-card__body">
+          <div class="work-card__title">Студия 42 м² с зонированием</div>
+          <p class="work-card__text">Умное зонирование небольшого пространства: спальня, рабочая зона, кухня-гостиная. Без потери ни одного сантиметра.</p>
+          <div class="work-card__meta"><span>Стиль: Лофт</span><span>42 м²</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="works__cta">
+      <p>Хотите увидеть больше проектов? Пришлю полное портфолио с описанием задач и решений.</p>
+      <a href="#contact" class="btn btn--accent">Обсудить мой проект</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Частые вопросы</div>
+      <h2 class="section-title">Ответы на главные вопросы</h2>
+    </div>
+    <div class="faq__list">
+      <details class="faq__item">
+        <summary class="faq__q">Сколько времени занимает разработка дизайн-проекта?</summary>
+        <div class="faq__a">Зависит от площади и сложности. Проект однокомнатной квартиры — 3–4 недели, трёхкомнатной — 6–8 недель. Сроки фиксируются в договоре. В процессе регулярно показываю промежуточные результаты.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q">Нужен ли дизайн-проект, если я уже знаю, что хочу?</summary>
+        <div class="faq__a">Да — и вот почему. Рабочий проект нужен строителям, чтобы всё выполнить точно. Он содержит чертежи, размеры, спецификации. Без него ремонт ведётся «на глазок» — и в итоге всегда что-то не так.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q">Работаете ли вы с маленькими бюджетами?</summary>
+        <div class="faq__a">Да, умею работать в разных бюджетных рамках. На консультации обсуждаем реальную сумму, и я честно говорю, что можно сделать красиво в ваших возможностях. Качество дизайна не зависит от стоимости материалов.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q">Что входит в полный дизайн-проект?</summary>
+        <div class="faq__a">Обмерный план, планировочные решения (несколько вариантов), 3D-визуализация, чертежи полов, потолков, стен, развёртки, схема освещения и электрики, план сантехники, спецификации материалов и мебели. Всё в одном пакете.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q">Вы работаете только в своём городе?</summary>
+        <div class="faq__a">Нет. Разработку проекта веду дистанционно для клиентов из любых городов. Для авторского надзора нужен выезд на объект — обсуждаем индивидуально. Онлайн-консультации — без ограничений по географии.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__q">Можно ли заказать только концепцию без рабочего проекта?</summary>
+        <div class="faq__a">Да, разрабатываю отдельные пакеты: только концепция с мудбордом и 3D, или только рабочие чертежи для уже согласованной концепции. Обсуждаем на консультации, что именно вам нужно.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ФОРМА + КОНТАКТЫ ===== -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Консультация</div>
+      <h2 class="section-title">Обсудим ваш проект</h2>
+      <p class="section-sub">Первая консультация бесплатно. Оставьте заявку — свяжусь в течение часа</p>
+    </div>
+    <div class="contact-row">
+      <div class="form-wrap">
+        <form id="leadForm" class="form" novalidate>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form__group">
+            <label class="form__label">Ваше имя *</label>
+            <input class="form__input" type="text" name="name" placeholder="Как вас зовут?" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Телефон или Telegram *</label>
+            <input class="form__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Тип объекта</label>
+            <select class="form__input form__select" name="service">
+              <option value="">Выберите тип</option>
+              <option>Квартира (студия / 1–2 комн.)</option>
+              <option>Квартира (3+ комн.)</option>
+              <option>Загородный дом / коттедж</option>
+              <option>Коммерческое помещение</option>
+              <option>Только 3D-визуализация</option>
+              <option>Авторский надзор</option>
+              <option>Подбор мебели и материалов</option>
+              <option>Декорирование</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Площадь (приблизительно)</label>
+            <input class="form__input" type="text" name="area" placeholder="Например: 65 м² или 3 комнаты">
+          </div>
+          <div class="form__group">
+            <label class="form__label">Бюджет на дизайн-проект</label>
+            <select class="form__input form__select" name="budget">
+              <option value="">Не определился</option>
+              <option>до 50 000 ₽</option>
+              <option>50 000 – 120 000 ₽</option>
+              <option>120 000 – 250 000 ₽</option>
+              <option>от 250 000 ₽</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Расскажите о проекте</label>
+            <textarea class="form__input form__textarea" name="comment" placeholder="Желаемый стиль, особые пожелания, сроки начала ремонта..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn--accent btn--full">Получить бесплатную консультацию</button>
+          <p class="form__agree">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+        </form>
+      </div>
+      <div class="contact-right">
+        <div class="contact-social">
+          <div class="social-contact-title">Написать напрямую</div>
+          <a href="https://t.me/yourusername" class="social-contact-item" target="_blank" rel="noopener">
+            <div class="social-contact-icon tg"><svg viewBox="0 0 24 24" fill="white" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.94 8.19l-2.02 9.53c-.15.67-.54.83-1.08.52l-3-2.21-1.45 1.4c-.16.16-.3.3-.61.3l.22-3.08 5.62-5.08c.24-.22-.05-.34-.37-.12L6.11 14.12l-2.96-.93c-.64-.2-.65-.64.14-.95l11.57-4.46c.54-.2 1.01.13.84.95l.24-.54z"/></svg></div>
+            <div><div class="social-contact-name">Telegram</div><div class="social-contact-val">@yourusername <em>(заглушка)</em></div></div>
+          </a>
+          <a href="https://wa.me/79990000000" class="social-contact-item" target="_blank" rel="noopener">
+            <div class="social-contact-icon wa"><svg viewBox="0 0 24 24" fill="white" width="20" height="20"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51-.17 0-.37-.02-.57-.02-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm0 21.82c-1.88 0-3.65-.5-5.18-1.37l-3.63 1.13 1.15-3.53A9.78 9.78 0 012.18 12C2.18 6.57 6.57 2.18 12 2.18S21.82 6.57 21.82 12 17.43 21.82 12 21.82z"/></svg></div>
+            <div><div class="social-contact-name">WhatsApp</div><div class="social-contact-val">+7 (999) 000-00-00 <em>(заглушка)</em></div></div>
+          </a>
+          <a href="https://instagram.com/yourusername" class="social-contact-item" target="_blank" rel="noopener">
+            <div class="social-contact-icon ig"><svg viewBox="0 0 24 24" fill="white" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+            <div><div class="social-contact-name">Instagram</div><div class="social-contact-val">@yourusername <em>(заглушка)</em></div></div>
+          </a>
+          <a href="tel:+79990000000" class="social-contact-item">
+            <div class="social-contact-icon ph"><svg viewBox="0 0 24 24" fill="white" width="20" height="20"><path d="M2 4.5A1.5 1.5 0 013.5 3h1.757c.487 0 .917.308 1.08.768l1.045 2.98a1.5 1.5 0 01-.341 1.574L6 9.43C7.13 11.42 8.57 12.87 10.43 14l1.108-1.09a1.5 1.5 0 011.574-.34l2.98 1.044c.46.162.768.593.768 1.08V16.5A1.5 1.5 0 0115.5 18C8.596 18 3 12.404 3 5.5V4.5z"/></svg></div>
+            <div><div class="social-contact-name">Телефон</div><div class="social-contact-val">+7 (999) 000-00-00 <em>(заглушка)</em></div></div>
+          </a>
+        </div>
+        <div class="contact-note">
+          <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><circle cx="10" cy="10" r="8" stroke="#5a7260" stroke-width="1.5"/><path d="M10 6v5l3 2" stroke="#5a7260" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Отвечаю в рабочие дни с 9:00 до 20:00
+        </div>
+        <div class="contact-geo">
+          <svg viewBox="0 0 20 20" fill="#5a7260" width="16" height="16"><path d="M10 2a6 6 0 00-6 6c0 4 6 10 6 10s6-6 6-10a6 6 0 00-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z"/></svg>
+          Ваш город · выезды по России онлайн и офлайн
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__left">
+      <a href="#" class="logo">
+        <div class="logo__mark"><svg viewBox="0 0 24 24" fill="none" width="14" height="14"><rect x="3" y="3" width="8" height="8" rx="1" fill="#fff"/><rect x="13" y="3" width="8" height="8" rx="1" fill="rgba(255,255,255,.6)"/><rect x="3" y="13" width="8" height="8" rx="1" fill="rgba(255,255,255,.6)"/><rect x="13" y="13" width="8" height="8" rx="1" fill="rgba(255,255,255,.3)"/></svg></div>
+        <span class="logo__text">Елена · дизайнер интерьера</span>
+      </a>
+      <p class="footer__copy">© <span id="year"></span> Дизайн интерьера. Работаю по договору.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#services">Услуги</a>
+      <a href="#price">Цены</a>
+      <a href="#works">Портфолио</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Консультация</a>
+    </div>
+    <div class="footer__social">
+      <a href="#" class="social-btn" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+      <a href="#" class="social-btn" title="Telegram"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.94 8.19l-2.02 9.53c-.15.67-.54.83-1.08.52l-3-2.21-1.45 1.4c-.16.16-.3.3-.61.3l.22-3.08 5.62-5.08c.24-.22-.05-.34-.37-.12L6.11 14.12l-2.96-.93c-.64-.2-.65-.64.14-.95l11.57-4.46c.54-.2 1.01.13.84.95l.24-.54z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://t.me/yourusername" class="fab fab--tg" target="_blank" rel="noopener" title="Telegram"><svg viewBox="0 0 24 24" fill="white" width="24" height="24"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.94 8.19l-2.02 9.53c-.15.67-.54.83-1.08.52l-3-2.21-1.45 1.4c-.16.16-.3.3-.61.3l.22-3.08 5.62-5.08c.24-.22-.05-.34-.37-.12L6.11 14.12l-2.96-.93c-.64-.2-.65-.64.14-.95l11.57-4.46c.54-.2 1.01.13.84.95l.24-.54z"/></svg></a>
+<a href="https://wa.me/79990000000" class="fab fab--wa" target="_blank" rel="noopener" title="WhatsApp"><svg viewBox="0 0 24 24" fill="white" width="24" height="24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51-.17 0-.37-.02-.57-.02-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm0 21.82c-1.88 0-3.65-.5-5.18-1.37l-3.63 1.13 1.15-3.53A9.78 9.78 0 012.18 12C2.18 6.57 6.57 2.18 12 2.18S21.82 6.57 21.82 12 17.43 21.82 12 21.82z"/></svg></a>
+
+<script src="script.js"></script>
+</body>
+</html>
